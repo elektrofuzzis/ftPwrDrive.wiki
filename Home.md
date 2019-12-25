@@ -12,3 +12,6 @@ Mit [3.2 Programmieren mit dem ftPwrDrive](3.2-Programmieren-mit-dem-ftPwrDrive)
 
 **ROBOPro Quick Start Guide**
 
+Lesen Sie die [Einleitung](Einleitung) mit Ihren Unterkapiteln, um sich grundsätzlich mit Schrittmotoren und Servos vertraut zu machen.
+
+[4. ROBOPro](4.-ROBOPro) beschreibt die Installation der Bibliothek.
