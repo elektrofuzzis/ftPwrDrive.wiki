@@ -16,6 +16,8 @@ Mit [3.2 Programmieren mit dem ftPwrDrive](3.2-Programmieren-mit-dem-ftPwrDrive)
 
 Lesen Sie die [Einleitung](Einleitung) mit Ihren Unterkapiteln, um sich grundsätzlich mit Schrittmotoren und Servos vertraut zu machen.
 
+In [4.1 Installation der Bibliothek](4.1-Installation-der-Bibliothek) wird erklärt wie Sie die ROBOPro-Bibliothek und die notwendige so-Library auf Ihrem TXT installieren.
+
 
 **Changelog**
 
