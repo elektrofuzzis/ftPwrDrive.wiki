@@ -1,5 +1,3 @@
-# Welcome to the ftPwrDrive wiki!
-
 [Changelog](Changelog)
 
 [1. Einleitung](1.-Einleitung)
