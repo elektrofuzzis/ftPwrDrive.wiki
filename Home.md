@@ -5,7 +5,7 @@ Herzlich willkommen beim ftPwrDrive Online Manual. Je nachdem, mit welchem Contr
 
 **Arduino & ftDuino Quick Start Guide**
 
-Lesen Sie die [Einleitung](1. Einleitung) mit Ihren Unterkapiteln, um sich grundsätzlich mit Schrittmotoren und Servos vertraut zu machen.
+Lesen Sie die [Einleitung](1.-Einleitung) mit Ihren Unterkapiteln, um sich grundsätzlich mit Schrittmotoren und Servos vertraut zu machen.
 
 Für die Inbetriebnahme sind [2. Inbetriebnahme der Hardware](2.-Inbetriebnahme-der-Hardware) und [3.1 Installation der Bibliothek](3.1-Installation-der-Bibliothek) Pflichtlektüre.
 
@@ -14,7 +14,7 @@ Mit [3.2 Programmieren mit dem ftPwrDrive](3.2-Programmieren-mit-dem-ftPwrDrive)
 
 **ROBOPro Quick Start Guide**
 
-Lesen Sie die [Einleitung](1. Einleitung) mit Ihren Unterkapiteln, um sich grundsätzlich mit Schrittmotoren und Servos vertraut zu machen.
+Lesen Sie die [Einleitung](1.-Einleitung) mit Ihren Unterkapiteln, um sich grundsätzlich mit Schrittmotoren und Servos vertraut zu machen.
 
 In [4.1 Installation der Bibliothek](4.1-Installation-der-Bibliothek) wird erklärt wie Sie die ROBOPro-Bibliothek und die notwendige so-Library auf Ihrem TXT installieren.
 
