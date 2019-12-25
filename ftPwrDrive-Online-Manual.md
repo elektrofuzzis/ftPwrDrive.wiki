@@ -14,4 +14,4 @@
 
 [1.5 Stromversorgung](1.5-Stromversorgung)
 
-[1.6 Anschlüsse](1.6 Anschlüsse)
+[1.6 Anschlüsse](1.6-Anschlüsse)
