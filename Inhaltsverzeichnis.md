@@ -9,4 +9,8 @@
 [1.6 Anschlüsse](1.6-Anschlüsse)<br><br>
 [2. Inbetriebnahme der Hardware](2.-Inbetriebnahme-der-Hardware)<br><br>
 [3. Arduino & ftDuino](3.-Arduino-&-ftDuino)<br>
-[3.1 Installation der Bibliothek](3.1-Installation-der-Bibliothek]<br>
+[3.1 Installation der Bibliothek](3.1-Installation-der-Bibliothek)<br>
+[3.2 Programmieren mit dem ftPwrDrive](3.2-Programmieren-mit-dem-ftPwrDrive)<br>
+[3.3 Beispielprogramme](3.3-Beispielprogramme)<br><br>
+[4. ROBOPro](4.-ROBOPro)<br><br>
+[Changelog](Changelog)
