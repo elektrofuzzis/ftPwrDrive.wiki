@@ -9,7 +9,7 @@ Lesen Sie die [Einleitung](1.-Einleitung) mit Ihren Unterkapiteln, um sich grund
 
 Für die Inbetriebnahme sind [2. Inbetriebnahme der Hardware](2.-Inbetriebnahme-der-Hardware) und [3.1 Installation der Bibliothek](3.1-Installation-der-Bibliothek) Pflichtlektüre.
 
-Mit [3.2 Programmieren mit dem ftPwrDrive](3.2-Programmieren-mit-dem-ftPwrDrive) lernen Sie mit der ftPwrDrive-Bibliothek umzugehen.
+Mit [3.2 Programmieren mit dem Arduino/ftDuino](3.2-Programmieren-mit-dem-Arduino/ftDuino) lernen Sie mit der ftPwrDrive-Bibliothek umzugehen.
 
 
 **ROBOPro Quick Start Guide**
