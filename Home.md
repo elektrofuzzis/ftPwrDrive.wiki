@@ -22,5 +22,3 @@ In [4.1 Installation der Bibliothek](4.1-Installation-der-Bibliothek) wird erkl√
 **Changelog**
 
 Im [Changelog] finden Sie die neuesten Verbesserungen am ftPwrDrive und seinen Bibliotheken.
-
-[4. ROBOPro](4.-ROBOPro) beschreibt die Installation der Bibliothek.
