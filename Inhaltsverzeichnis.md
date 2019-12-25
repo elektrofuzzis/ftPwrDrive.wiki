@@ -13,4 +13,3 @@
 [3.2 Programmieren mit dem ftPwrDrive](3.2-Programmieren-mit-dem-ftPwrDrive)<br>
 [3.3 Beispielprogramme](3.3-Beispielprogramme)<br><br>
 [4. ROBOPro](4.-ROBOPro)<br><br>
-[Changelog](Changelog)
