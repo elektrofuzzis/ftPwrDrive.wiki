@@ -21,4 +21,4 @@ In [4.1 Installation der Bibliothek](4.1-Installation-der-Bibliothek) wird erkl√
 
 **Changelog**
 
-Im [Changelog] finden Sie die neuesten Verbesserungen am ftPwrDrive und seinen Bibliotheken.
+Im [Changelog](Changelog) finden Sie die neuesten Verbesserungen am ftPwrDrive und seinen Bibliotheken.
