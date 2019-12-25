@@ -2,6 +2,8 @@
 
 [Changelog](Changelog)
 
-[Einleitung](Einleitung)
+[Einleitung](1. Einleitung)
 
-[Schrittmotoren](Schrittmotoren)
+[Schrittmotoren](1.1 Schrittmotoren)
+
+[Servos](1.2 Servos)
