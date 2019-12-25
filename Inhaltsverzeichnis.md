@@ -1,15 +1,12 @@
 [Changelog](Changelog)
 
-[1. Einleitung](1.-Einleitung)
-
-[1.1 Schrittmotoren](1.1-Schrittmotoren)
-
-[1.2 Servos](1.2-Servos)
-
-[1.3 Endlagenschalter & Notaus](1.3-Endlagenschalter-&-Notaus)
-
-[1.4 I²C-Bus](1.4-I²C-Bus)
-
-[1.5 Stromversorgung](1.5-Stromversorgung)
-
-[1.6 Anschlüsse](1.6-Anschlüsse)
+[1. Einleitung](1.-Einleitung)<br>
+[1.1 Schrittmotoren](1.1-Schrittmotoren)<br>
+[1.2 Servos](1.2-Servos)<br>
+[1.3 Endlagenschalter & Notaus](1.3-Endlagenschalter-&-Notaus)<br>
+[1.4 I²C-Bus](1.4-I²C-Bus)<br>
+[1.5 Stromversorgung](1.5-Stromversorgung)<br>
+[1.6 Anschlüsse](1.6-Anschlüsse)<br><br>
+[2. Inbetriebnahme der Hardware](2.-Inbetriebnahme-der-Hardware)<br><br>
+[3. Arduino & ftDuino](3.-Arduino-&-ftDuino)<br>
+[3.1 Installation der Bibliothek](3.1-Installation-der-Bibliothek]<br>
