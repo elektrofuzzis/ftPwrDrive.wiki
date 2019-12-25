@@ -1,3 +1,5 @@
 # Welcome to the ftPwrDrive wiki!
 
-[Einleitung](Einleitung.md)
+[Changelog](Changelog)
+
+[Einleitung](Einleitung)
