@@ -9,12 +9,14 @@ Lesen Sie die [Einleitung](1.-Einleitung) mit Ihren Unterkapiteln, um sich grund
 
 Für die Inbetriebnahme sind [2. Inbetriebnahme der Hardware](2.-Inbetriebnahme-der-Hardware) und [3.1 Installation der Bibliothek](3.1-Installation-der-Bibliothek) Pflichtlektüre.
 
-Mit [3.2 Programmieren mit dem Arduino/ftDuino](3.2-Programmieren-mit-dem-Arduino/ftDuino) lernen Sie mit der ftPwrDrive-Bibliothek umzugehen.
+Mit [3.2 Programmieren mit dem Arduino/ftDuino](3.2-Programmieren-mit-dem-Arduino-ftDuino) lernen Sie mit der ftPwrDrive-Bibliothek umzugehen.
 
 
 **ROBOPro Quick Start Guide**
 
 Lesen Sie die [Einleitung](1.-Einleitung) mit Ihren Unterkapiteln, um sich grundsätzlich mit Schrittmotoren und Servos vertraut zu machen.
+
+Für die Inbetriebnahme sind [2. Inbetriebnahme der Hardware](2.-Inbetriebnahme-der-Hardware) und [3.1 Installation der Bibliothek](3.1-Installation-der-Bibliothek) Pflichtlektüre.
 
 In [4.1 Installation der Bibliothek](4.1-Installation-der-Bibliothek) wird erklärt wie Sie die ROBOPro-Bibliothek und die notwendige so-Library auf Ihrem TXT installieren.
 
