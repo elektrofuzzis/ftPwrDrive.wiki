@@ -8,7 +8,8 @@
 [1.5 Stromversorgung](1.5-Stromversorgung)<br>
 [1.6 Anschlüsse](1.6-Anschlüsse)<br><br>
 [2. Inbetriebnahme der Hardware](2.-Inbetriebnahme-der-Hardware)<br>
-[2.1 Maintenance Mode](2.1-Maintenance-Mode)<br><br>
+[2.1 Maintenance Mode](2.1-Maintenance-Mode)<br>
+[2.2 Firmware update](2.2-Firmware-update)<br><br>
 [3. Arduino & ftDuino](3.-Arduino-&-ftDuino)<br>
 [3.1 Installation der Bibliothek](3.1-Installation-der-Bibliothek)<br>
 [3.2 Programmieren mit dem ftPwrDrive](3.2-Programmieren-mit-dem-ftPwrDrive)<br>
