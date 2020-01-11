@@ -14,7 +14,7 @@ Als abgesetzter Controller erhält der ftPwrDrive nur kurze Befehle über den I�
 
 Mit dem folgenden Code-Snippet wird dem Controller mit setRelDistance das Ziel 1000 Schritte gesetzt.
 
-<img src="https://github.com/elektrofuzzis/ftPwrDrive/blob/master/wikifiles/img/arduino/snippet2.png">
+<img src="https://github.com/elektrofuzzis/ftPwrDrive/blob/master/wikifiles/img/ROBOPro/snippet1.png">
 
 Erst mit dem startMoving-Kommando startet der Motor. Es können so zunächst verschiedene Parameter für die Motoren gesetzt werden und diese dann gemeinsam gestartet werden.
 
@@ -26,13 +26,13 @@ Mit der while-Schleife wird auf das Ende der Bewegung aktiv gewartet. In der Sch
 
 Das Ansteuern von mehreren Motoren ist ebenfalls sehr einfach.
 
-<img src="https://github.com/elektrofuzzis/ftPwrDrive/blob/master/wikifiles/img/arduino/snippet3.png">
+<img src="https://github.com/elektrofuzzis/ftPwrDrive/blob/master/wikifiles/img/ROBOPro/snippet2.png">
 
 In diesem Code-Snippet werden für die Motoren M1 und M2 die Fahrziele 1000 bzw. 2000 Schritte gesetzt. Bei startMovingAll müssen auch beide Motoren angegeben werden.
 
 Die while-Schleife prüft mit isMovingAll, ob noch mindestens ein Motor am Laufen ist. Um nicht immer die while-Schleife schreiben zu müssen, kann über das Kommando wait auch auf das Ende der Bewegung gewartet werden.
 
-<img src="https://github.com/elektrofuzzis/ftPwrDrive/blob/master/wikifiles/img/arduino/snippet4.png">
+<img src="https://github.com/elektrofuzzis/ftPwrDrive/blob/master/wikifiles/img/ROBOPro/snippet3.png">
 
 Die meisten Kommandos gibt es sowohl als einfache Implementierung um einen Motor zu steuern, als auch in der *-All-Fassung um mehrere Motoren gleichzeitig anzusprechen.
 
@@ -48,7 +48,7 @@ Der Haltestrom führt allerdings zu zwei Nebeneffekten: Da weiterhin ein Strom f
 
 Das aktive Halten der Position wird nicht in allen Modellen benötigt. Der ftPwrDrive kann den Haltestrom deshalb je Motor im Stillstand an- und abschalten.
 
-<img src="https://github.com/elektrofuzzis/ftPwrDrive/blob/master/wikifiles/img/arduino/snippet5.png">
+<img src="https://github.com/elektrofuzzis/ftPwrDrive/blob/master/wikifiles/img/ROBOPro/snippet4.png">
 
 Beim startMoving-Kommando kann über einen zweiten Parameter das Abschaltverhalten mit angegeben werden Im Beispiel bleibt die Endstufe nach dem Ende der Verfahrbewegung ein-geschaltet. Ohne Angabe wird die Endstufe nach dem Anhalten der Motoren ausgeschaltet.
 
@@ -60,11 +60,11 @@ Für jeden Motor kann am ftPwrDrive ein Endschalter angeschlossen werden. An den
 
 Ist der Kontakt geschlossen, so unterbricht der ftPwrDrive sofort die Fahrbewegung des zugehörigen Motors.  Über zwei parallel geschaltete Schalter lassen sich auch zwei Endlageschalter für eine Achse aufbauen.
 
-<img src="https://github.com/elektrofuzzis/ftPwrDrive/blob/master/wikifiles/img/arduino/snippet6.png">
+<img src="https://github.com/elektrofuzzis/ftPwrDrive/blob/master/wikifiles/img/ROBOPro/snippet5.png">
 
 Der Endschalter lässt sich gleichzeitig über das homing-Kommando auch als Referenzpunkt verwenden.
 
-<img src="https://github.com/elektrofuzzis/ftPwrDrive/blob/master/wikifiles/img/arduino/snippet7.png">
+<img src="https://github.com/elektrofuzzis/ftPwrDrive/blob/master/wikifiles/img/ROBOPro/snippet6.png">
 
 Über den zweiten Parameter beim homing-Kommando wird die Richtung und die maximale Schrittanzahl angegeben. Wird im Beispiel der Endschalter nach 10000 Schritten nicht erreicht, so stoppt die Referenzfahrt.
 
@@ -78,7 +78,7 @@ Der ftPwrDrive kann auch mit absoluten Koordinaten arbeiten. Dazu muss zunächst
 
 Anschließend kann mit absoluten Koordinaten gearbeitet werden.
 
-<img src="https://github.com/elektrofuzzis/ftPwrDrive/blob/master/wikifiles/img/arduino/snippet8.png"><br>
+<img src="https://github.com/elektrofuzzis/ftPwrDrive/blob/master/wikifiles/img/ROBOPro/snippet7.png"><br>
 
 <br>
 
@@ -90,10 +90,10 @@ Dieses Problem lösen die beiden Kommandos setGearFactor und setRelDistanceR.
 
 Mit setGearFactor wird der Umrechnungsfaktor von realen Koordinaten – z.B. Millimeter – auf die dafür notwendigen Schritte angegeben. Für die normalen fischertechnik Bauteile gibt es Konstanten, im Beispiel der Schneckenantrieb. Bei setRelDistanceR wird nun die zu fahrende Strecke in Millimeter angegeben.
 
-<img src="https://github.com/elektrofuzzis/ftPwrDrive/blob/master/wikifiles/img/arduino/snippet9.png">
+<img src="https://github.com/elektrofuzzis/ftPwrDrive/blob/master/wikifiles/img/ROBOPro/snippet8.png">
 
 Über einen dritten Parameter kann setGearFactor ein Getriebe darstellen. Das Beispiel ist ein Getriebe aus einem Z40 und einem Z30 Zahnrad.
 
-<img src="https://github.com/elektrofuzzis/ftPwrDrive/blob/master/wikifiles/img/arduino/snippet10.png">
+<img src="https://github.com/elektrofuzzis/ftPwrDrive/blob/master/wikifiles/img/ROBOPro/snippet9.png">
 
 Anschließende Verfahrbewegungen werden dann in Umdrehungen angegeben.
