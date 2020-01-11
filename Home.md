@@ -20,6 +20,7 @@ Für die Inbetriebnahme sind [2. Inbetriebnahme der Hardware](2.-Inbetriebnahme-
 
 In [4.1 Installation der Bibliothek](4.1-Installation-der-Bibliothek) wird erklärt wie Sie die ROBOPro-Bibliothek und die notwendige so-Library auf Ihrem TXT installieren.
 
+Mit [4.2 Programmieren unter ROBOPro](4.2-Programmieren-unter-ROBOPro) lernen Sie mit der ftPwrDrive-Bibliothek umzugehen.
 
 **Changelog**
 
