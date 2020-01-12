@@ -1,5 +1,5 @@
-[Changelog](Changelog)
-[API Reference](API-reference)
+[Changelog](Changelog)<br>
+[API Reference](API-reference)<br>
 
 [1. Einleitung](1.-Einleitung)<br>
 [1.1 Schrittmotoren](1.1-Schrittmotoren)<br>
