@@ -14,7 +14,7 @@
 
 Mit **setAbsDistance** wird die Sollposition in absoluten Koordinaten für einen Motor gesetzt. Das Kommando startet nicht die Bewegung, diese muss mit **startMoving** ausgelöst werden. Die Angabe der Sollposition erfolgt in Schritten.
 
-**setAbsDistanceAll** hat die gleiche Funktion, nur dass hier die Sollposition für alle Motoren gleichzeitig gesetzt werden.
+**setAbsDistanceAll** hat die gleiche Funktion, nur dass hier die Sollpositionen für alle Motoren gleichzeitig gesetzt werden.
 
 Die Motoren sind als [Konstanten](API-motor-constants) definiert.
 
