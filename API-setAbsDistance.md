@@ -22,6 +22,6 @@ Die Motoren sind als [Konstanten](API-motor-constants) definiert.
 
 **setAbsDistance** sets the target position of a motor in absolute coordinates. The command doesn't start the motor at all, **startMoving** starts a motor with all set parameters. The units of the target position are steps.
 
-**setAbsDistanceAll** is the same, but it sets the target porsition for all motors.
+**setAbsDistanceAll** is the same, but it sets the target position for all motors.
 
 Use the motor [constants](API-motor-constants).
