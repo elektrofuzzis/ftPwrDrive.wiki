@@ -15,4 +15,8 @@
 
 **gear**
 
-[gear constants](API-gear-constants)
+[gear constants](API-gear-constants)<br>
+
+**misc**
+[boolean constants](API-boolean-constants)<br>
+
