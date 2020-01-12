@@ -11,3 +11,7 @@
 <td><img src="https://github.com/elektrofuzzis/ftPwrDrive/blob/master/wikifiles/img/ROBOPro/microstepping.png"></td>
 </tr>
 </table>
+
+Beim ftPwrDrive kann der Microstepping-Mode per API festgelegt werden. Der Modus wird für alle vier Motoren gleich gesetzt.  Mit **setMicroStepMode** wird der Modus gesetzt, er kann mit **getMicroStepMode** wieder ausgelesen werden.
+
+Die möglichen Microstepping-Modi sind als Konstanten definiert.
