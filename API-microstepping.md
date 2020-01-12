@@ -14,7 +14,7 @@
 
 Beim ftPwrDrive kann der Microstepping-Mode per API festgelegt werden. Der Modus wird für alle vier Motoren gleich gesetzt.  Mit **setMicroStepMode** wird der Modus gesetzt, er kann mit **getMicroStepMode** wieder ausgelesen werden.
 
-Die möglichen Microstepping-Modi sind als Konstanten definiert.
+Die möglichen Microstepping-Modi sind als [Konstanten](API-microstepping-constants)definiert.
 
 <hr>
 
