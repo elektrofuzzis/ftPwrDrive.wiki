@@ -17,6 +17,9 @@
 **gear**
 
 [gear constants](API-gear-constants)<br>
+[setAbsDistanceR](API-setAbsDistanceR)<br>
+[setGearFactor](API-setGearFactor)<br>
+[setRelDistanceR](API-setRelDistanceR)<br>
 
 **misc**
 
