@@ -11,6 +11,8 @@
 <td><img src="https://github.com/elektrofuzzis/ftPwrDrive/blob/master/wikifiles/img/ROBOPro/setAbsDistanceR.png"></td>
 </tr>
 </table>
-Konstanten für die fischertechnik Zahnräder um über **setGearFactor** den Getriebefaktor festzulegen und mit **setAbsDistanceR** oder **setRelDistanceR** in echten Koordinaten zu arbeiten.
+Mit **setAbsDistanceR** wird ähnlich wie bei **setAbsDistance** ein Verfahrziel in absoluten Koordianten vorgegeben. Während bei **setAbsDistance** die Koordinaten in Schritten angegeben werden, nutzt **setAbsDistanceR** echte Koordinaten.<br>
+Um **setAbsDistanceR** zu nutzen, muss zunächst mit **setGearFactor** der Getriebefaktor festgelegt werden. Der Getriebefaktor ist der Umrechnungsfaktor von Schritten zu realen Einheiten.<br>
+**setGearFactor( M1, Z30, Z40 );** definiert für den Motor M1 ein Getriebe bestehend aus den Zahnrädern Z30 und Z40. Anschließende **setAbsDistanceR**-Kommandos beziehen sich nun auf ganze Umdrehungen. **setAbsDistanceR( M1, 2 );** bewegt den Motor so, dass die Achse am Ende des Getriebes zwei Umdrehungen von Nullpunkt entfernt zu Stillstand kommt.<br>
+Werden in **setGearFactor** ausschließlich Zahnräder angegeben, so ist die Einheit bei **setAbsDistanceR** immer eine Achsumdrehung. Wurde bei **setGearFactor** auch die Spindel (WORMSCREW) verwendet, so werden bei **setAbsDistanceR** Millimeter übergeben.
 <hr>
-Constants representing the fischertechnik gears. You can use them, to define your gear with **setGearFactor**. Afterwards you could use real coordinates with **setAbsDistanceR** and **setRelDistanceR**.
