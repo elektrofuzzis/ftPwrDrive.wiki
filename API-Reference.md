@@ -6,6 +6,7 @@
 **motor**
 
 [motor constants](API-motor-constants)<br>
+[motor status constants](API-motor-status-constants)<br>
 [setAbsDistance](API-setAbsDistance)<br>
 [setAbsDistanceAll](API-setAbsDistance)<br>
 [setRelDistance](API-setRelDistance)<br>
