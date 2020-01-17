@@ -11,7 +11,8 @@
 <td><img src="https://github.com/elektrofuzzis/ftPwrDrive/blob/master/wikifiles/img/ROBOPro/setAbsDistanceR.png"></td>
 </tr>
 </table>
-Mit **setAbsDistanceR** wird ähnlich wie bei **setAbsDistance** ein Verfahrziel in absoluten Koordianten vorgegeben. Während bei **setAbsDistance** die Koordinaten in Schritten angegeben werden, nutzt **setAbsDistanceR** echte Koordinaten.<br>
+Mit **setAbsDistanceR** wird ähnlich wie bei **setAbsDistance** ein Verfahrziel in absoluten Koordianten vorgegeben. Während bei **setAbsDistance** die Koordinaten in Schritten angegeben werden, nutzt **setAbsDistanceR** echte Koordinaten.
+<br>
 
 
 Um **setAbsDistanceR** zu nutzen, muss zunächst mit **setGearFactor** der Getriebefaktor festgelegt werden. Der Getriebefaktor ist der Umrechnungsfaktor von Schritten zu realen Einheiten.<br>
