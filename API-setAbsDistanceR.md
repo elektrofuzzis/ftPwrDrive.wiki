@@ -11,6 +11,7 @@
 <td><img src="https://github.com/elektrofuzzis/ftPwrDrive/blob/master/wikifiles/img/ROBOPro/setAbsDistanceR.png"></td>
 </tr>
 </table>
+
 Mit **setAbsDistanceR** wird ähnlich wie bei **setAbsDistance** ein Verfahrziel in absoluten Koordianten vorgegeben. Während bei **setAbsDistance** die Koordinaten in Schritten angegeben werden, nutzt **setAbsDistanceR** echte Einheiten.
 <br>
 
