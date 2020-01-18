@@ -24,7 +24,7 @@ setMaxSpeed<br>
 [setRelDistanceAll](API-setRelDistance)<br>
 setPosition<br>
 setPositionAll<br>
-stopMoving>br>
+stopMoving<br>
 stopMovingAll<br>
 wait<br>
 startMoving<br>
