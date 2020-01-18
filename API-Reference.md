@@ -24,4 +24,5 @@
 **misc**
 
 [boolean constants](API-boolean-constants)<br>
+[watchdog](API-watchdog)<br>
 
