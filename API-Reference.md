@@ -22,11 +22,11 @@ isMovingAll<br>
 setMaxSpeed<br>
 [setRelDistance](API-setRelDistance)<br>
 [setRelDistanceAll](API-setRelDistance)<br>
-<setPosition><br>
-<setPositionAll><br>
-<stopMoving><br>
-<stopMovingAll><br>
-<wait><br>
+setPosition<br>
+setPositionAll<br>
+stopMoving>br>
+stopMovingAll<br>
+wait<br>
 startMoving<br>
 startMovingAll<br>
 
