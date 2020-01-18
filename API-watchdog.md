@@ -12,7 +12,9 @@
 </tr>
 </table>
 
-Der ftPwrDrive ist ein eigenständiger Controller, der die gesendeten Verfahrkommandos selbständig ausführt. Wird das übergeordnete Programm auf dem TXT beendet, so erfährt der ftPwrDrive nichts davon. Die Motoren arbeiten die Kommandos weiter ab. Um das Programmende auf dem TXT zu erkennen, kann mit einem Watchdog gearbeitet werden:
+Der ftPwrDrive ist ein eigenständiger Controller, der die gesendeten Verfahrkommandos selbständig ausführt. Wird das Programm auf dem Hauptcontroller (TXT/ftDuino/Arduino) beendet, so erfährt der ftPwrDrive nichts davon. Die Motoren arbeiten die Kommandos weiter ab. Das Programmende auf dem Hauptcontroller kann mit dem Watchdog-Kommando erkannt werden.
+
+Der Watchdog auf dem ftPwrDrive erwartet eine regelmäßig ein Lebenszeichen vom Hauptkontroller. Wird kein Lebenszeichen erkannt,
 
 <img src="https://github.com/elektrofuzzis/ftPwrDrive/blob/master/wikifiles/img/ROBOPro/snippet10.png">
 
