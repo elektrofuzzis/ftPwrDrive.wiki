@@ -31,6 +31,7 @@ startMoving<br>
 startMovingAll<br>
 
 **servo**
+
 getServo<br>
 getServoAll<br>
 getServoOffset<br>
@@ -53,4 +54,3 @@ setServoOnOff<br>
 
 [boolean constants](API-boolean-constants)<br>
 [watchdog](API-watchdog)<br>
-
