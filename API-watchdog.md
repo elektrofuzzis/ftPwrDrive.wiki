@@ -16,7 +16,7 @@ Der ftPwrDrive ist ein eigenständiger Controller, der die gesendeten Verfahrkom
 
 Der Watchdog auf dem ftPwrDrive erwartet eine regelmäßig ein Keepalive-Signal vom Hauptkontroller. Wird kein Keepalive-Signal mehr gesendet, stoppt der ftPwrDrive alle Motoren.
 
-Diese Funktion wird mit dem ersten **setWatchdog**-Kommando aktviert. Übergeben wird die Zeit in Millisekunden, bis zu der das nächste **setWatchdog**-Kommando als erwartet wird.
+Diese Funktion wird mit dem ersten **Watchdog**-Kommando aktviert. Übergeben wird die Zeit in Millisekunden, bis zu der das nächste **Watchdog**-Kommando als erwartet wird.
 
 In ROBOPro können mehrere Threads verarbeitet werden. Deshalb stehen hier zwei weitere Kommandos für ein einfaches Handling der Watchdog-Funktion zur Verfügung:
 
@@ -30,11 +30,11 @@ Im Nebeneffekt werden regelmäßig Kommandos über den I²C-Bus an den ftPwrDriv
 
 <hr>
 
-The ftPwrDrive is a independend controller, which runs all motor commands on its own. If you stop the main program on your main controller (TXT/ftDuino/Arduino), ftPwrDrive won't recognize this. All motors will keep on running. The **setWatchdog** command could handle this issue: after recognizing the end of the main program ftPwrDrive will stop all motors. 
+The ftPwrDrive is a independend controller, which runs all motor commands on its own. If you stop the main program on your main controller (TXT/ftDuino/Arduino), ftPwrDrive won't recognize this. All motors will keep on running. The **Watchdog** command could handle this issue: after recognizing the end of the main program ftPwrDrive will stop all motors. 
 
 The build in watchdog of the ftPwrDrive expects regulary keep alive signals from your main controller. If the main controller doesn't send the keep alives signals any more, ftPwrDrive stops all motors. 
 
-This function is activated with the first **setWatchog** command. The parameter is the time in milliseconds, until the watchdog will stop the motors. With subsequent **setWatchdog** commands you could send the needed keepalive signals.
+This function is activated with the first **Watchog** command. The parameter is the time in milliseconds, until the watchdog will stop the motors. With subsequent **Watchdog** commands you could send the needed keepalive signals.
 
 ROBOPro could handle several threads. Therefore we integrated two additional commands for a very simple watchdog handling at the TXT:
 
