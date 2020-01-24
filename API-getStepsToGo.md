@@ -12,12 +12,8 @@
 </tr>
 </table>
 
-Beim ftPwrDrive kann der Microstepping-Mode per API festgelegt werden. Der Modus wird für alle vier Motoren gleich gesetzt.  Mit **setMicroStepMode** wird der Modus gesetzt, er kann mit **getMicroStepMode** wieder ausgelesen werden.
-
-Die möglichen Microstepping-Modi sind als [Konstanten](API-microstepping-constants) definiert.
+Das Kommando gibt die Anzahl Schritte zurück, die der Motor noch bis zum Ende der Verfahrbewegung zurücklegen muss.
 
 <hr>
 
-Microstepping modes could be set via API. The mode will be used for all stepping motors. **setMicroStepMode** sets the mode, **getMicroStepMode** could be used to read the mode.
-
-Use the microstepping [constants](API-microstepping-constants) to set and get the mode.
+This commands returns the number of steps, which the motor has still to do.
