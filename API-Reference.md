@@ -8,8 +8,8 @@
 [endStopActive](API-endStopActive)<br>
 [emergencyStopActive](API-emergencyStopActive)<br>
 [getMaxSpeed](API-getMaxSpeed)<br>
-getPosition<br>
-getPositionalAll<br>
+[getPosition](API-getPosition)<br>
+[getPositionalAll](API-getPosition)<br>
 getState<br>
 [getStepsToGo](API-getStepsToGo)<br>
 homing<br>
