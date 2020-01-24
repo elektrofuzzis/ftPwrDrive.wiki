@@ -11,6 +11,7 @@ getMaxSpeed<br>
 getPosition<br>
 getPositionalAll<br>
 getState<br>
+[getStepsToGo](API-getStepsToGo)<br>
 homing<br>
 isHoming<br>
 isMoving<br>
