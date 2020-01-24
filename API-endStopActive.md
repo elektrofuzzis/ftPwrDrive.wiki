@@ -12,8 +12,8 @@
 </tr>
 </table>
 
-Das Kommando gibt die Anzahl Schritte zurück, die der Motor noch bis zum Ende der Verfahrbewegung zurücklegen muss.
+Das Kommando testet, ob der Endlagenschalter des Motors aktiv ist.
 
 <hr>
 
-This commands returns the number of steps, which the motor has still to do.
+Tests, if the endstop switch of the motor is activated.
