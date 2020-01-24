@@ -5,7 +5,7 @@
 
 **motor**
 
-endStopActive<br>
+[endStopActive](API-endStopActive)<br>
 emergencyStopActive<br>
 getMaxSpeed<br>
 getPosition<br>
