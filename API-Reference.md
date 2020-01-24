@@ -10,7 +10,7 @@
 [getMaxSpeed](API-getMaxSpeed)<br>
 [getPosition](API-getPosition)<br>
 [getPositionalAll](API-getPosition)<br>
-getState<br>
+[getState](API-getState)<br>
 [getStepsToGo](API-getStepsToGo)<br>
 homing<br>
 isHoming<br>
