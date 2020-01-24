@@ -7,7 +7,7 @@
 
 [endStopActive](API-endStopActive)<br>
 [emergencyStopActive](API-emergencyStopActive)<br>
-getMaxSpeed<br>
+[getMaxSpeed](API-getMaxSpeed)<br>
 getPosition<br>
 getPositionalAll<br>
 getState<br>
